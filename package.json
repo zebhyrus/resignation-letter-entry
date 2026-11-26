@@ -1,0 +1,1 @@
+{"description":"The funniest one-line resignation letter, written by a retry loop.","main":"main.ts","name":"resignation-letter-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
